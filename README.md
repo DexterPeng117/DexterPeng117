@@ -2,7 +2,18 @@
 
 Computer Science student passionate about building developer tools, algorithms, and systems.
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### [DigitalMarketingAgent](https://github.com/DexterPeng117/DigitalMarketingAgent) — AI Video Ad Generation Pipeline
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/DexterPeng117/DigitalMarketingAgent)
+
+An independent, clean-room AI pipeline that turns product photos into finished video ads: LLM-driven storyboarding, Wan video generation, TTS narration with auto-generated subtitles, and multi-platform publish tracking.
+
+- 🖼️ Product photos → LLM storyboard → AI-generated video scenes
+- 🎥 Wan 2.7 video generation via OpenRouter
+- 🗣️ TTS narration + auto-synced subtitles
+- 📊 Multi-platform publish tracking and analytics
 
 ### [TimeRail](https://github.com/DexterPeng117/TimeRail) — Visual Branching Code History for IntelliJ IDEA
 
@@ -27,3 +38,4 @@ Snapshot your editor state at any moment and restore any past state with one cli
 
 - 📧 dexterpenggm@gmail.com
 - 🌐 [Portfolio](https://dexterpeng117.github.io)
+
